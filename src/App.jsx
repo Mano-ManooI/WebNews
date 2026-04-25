@@ -35,7 +35,7 @@ function App(){
       <Header />
       <main>
         <div id="topNews">
-          <span><SlEnergy /> Test</span>
+          <span><SlEnergy /> Urgente</span>
           <p>Últimas atualizações: Governo anuncia novo pacote de investimentos em infraestrutura para 2028</p>
         </div>
         <div id="mainNews">
